@@ -1,0 +1,29 @@
+{
+ "tipo": "video",
+ "descripcion": "En el video hay Chris Hemsworth como Thor de la película Thor: The Dark World. Lleva un disfraz y está de pie delante de una mesa con una estatua de Thor en ella.",
+ "descripcion_ingles": "The image shows Chris Hemsworth as Thor from the movie Thor: The Dark World. He is wearing a costume and is standing in front of a table with a statue of Thor on it.",
+ "objetos": "El detector encontró 3 bottle, 2 person.",
+ "corregida": false,
+ "caras_arregladas": 0,
+ "coloreada": false,
+ "duracion_narracion": 11.008,
+ "ancho_entrada": 768,
+ "alto_entrada": 432,
+ "ancho_salida": 768,
+ "alto_salida": 432,
+ "duracion_video": 5.0,
+ "estilo": "Ghibli",
+ "clip": {
+  "fps": 23.976023976023978,
+  "fps_salida": 12.0,
+  "cuadros": 60,
+  "medidas": [
+   768,
+   432
+  ]
+ },
+ "mejorada": "mejorada.mp4",
+ "narracion": "narracion.wav",
+ "descarga": "descarga.mp4",
+ "antes": "antes.mp4"
+}

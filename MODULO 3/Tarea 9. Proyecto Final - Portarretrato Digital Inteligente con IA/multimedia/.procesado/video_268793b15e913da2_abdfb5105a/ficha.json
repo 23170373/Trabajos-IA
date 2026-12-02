@@ -1,0 +1,29 @@
+{
+ "tipo": "video",
+ "descripcion": "En el video hay dos soles rojos en el cielo con nubes en el fondo, creando un bello contraste entre el rojo vibrante del sol y el azul oscuro del cielo.",
+ "descripcion_ingles": "The image shows two red suns in the sky with clouds in the background, creating a beautiful contrast between the vibrant red of the sun and the dark blue of the sky.",
+ "objetos": "El detector encontró 1 orange.",
+ "corregida": false,
+ "caras_arregladas": 0,
+ "coloreada": false,
+ "duracion_narracion": 14.0,
+ "ancho_entrada": 640,
+ "alto_entrada": 360,
+ "ancho_salida": 640,
+ "alto_salida": 360,
+ "duracion_video": 8.0,
+ "estilo": "Hayao",
+ "clip": {
+  "fps": 25.0,
+  "fps_salida": 15.0,
+  "cuadros": 120,
+  "medidas": [
+   640,
+   360
+  ]
+ },
+ "mejorada": "mejorada.mp4",
+ "narracion": "narracion.wav",
+ "descarga": "descarga.mp4",
+ "antes": "antes.mp4"
+}

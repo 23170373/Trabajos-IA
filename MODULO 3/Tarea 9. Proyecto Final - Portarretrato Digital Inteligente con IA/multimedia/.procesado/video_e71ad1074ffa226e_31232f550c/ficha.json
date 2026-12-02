@@ -1,0 +1,29 @@
+{
+ "tipo": "video",
+ "descripcion": "En el video hay dos astronautas caminando en el océano con un barco en el fondo. El cielo está lleno de nubes blancas y esponjosas y el agua está tranquila y tranquila.",
+ "descripcion_ingles": "The image shows two astronauts walking in the ocean with a boat in the background. The sky is filled with white, fluffy clouds and the water is calm and still.",
+ "objetos": "El detector encontró 2 person, 1 boat.",
+ "corregida": false,
+ "caras_arregladas": 0,
+ "coloreada": false,
+ "duracion_narracion": 13.104,
+ "ancho_entrada": 960,
+ "alto_entrada": 544,
+ "ancho_salida": 960,
+ "alto_salida": 544,
+ "duracion_video": 5.0,
+ "estilo": "Ghibli",
+ "clip": {
+  "fps": 29.97002997002997,
+  "fps_salida": 12.0,
+  "cuadros": 60,
+  "medidas": [
+   960,
+   544
+  ]
+ },
+ "mejorada": "mejorada.mp4",
+ "narracion": "narracion.wav",
+ "descarga": "descarga.mp4",
+ "antes": "antes.mp4"
+}

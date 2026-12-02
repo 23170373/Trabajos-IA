@@ -1,0 +1,16 @@
+{
+ "descripcion": "Es una foto de un hombre con una barba larga usando un uniforme militar. Tiene una expresión seria en su cara y sus ojos se centran intensamente en algo en la distancia.",
+ "descripcion_ingles": "The image shows a photo of a man with a long beard wearing a military uniform. He has a serious expression on his face and his eyes are focused intently on something in the distance.",
+ "objetos": "El detector encontró 1 person.",
+ "corregida": false,
+ "caras_arregladas": 0,
+ "coloreada": true,
+ "duracion_narracion": 12.352,
+ "ancho_entrada": 220,
+ "alto_entrada": 320,
+ "ancho_salida": 1760,
+ "alto_salida": 2560,
+ "estilo_foto": "Ghibli (SDXL)",
+ "mejorada": "mejorada.png",
+ "narracion": "narracion.wav"
+}

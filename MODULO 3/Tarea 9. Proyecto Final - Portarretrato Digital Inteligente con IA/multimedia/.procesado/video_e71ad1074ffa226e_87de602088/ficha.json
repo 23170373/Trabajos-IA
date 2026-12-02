@@ -1,0 +1,29 @@
+{
+ "tipo": "video",
+ "descripcion": "En el video hay un hombre en un traje espacial caminando a través del océano, con un vehículo en el fondo y un cielo nublado arriba.",
+ "descripcion_ingles": "The image shows a man in a space suit walking through the ocean, with a vehicle in the background and a cloudy sky above.",
+ "objetos": "El detector encontró 1 person, 1 boat.",
+ "corregida": false,
+ "caras_arregladas": 0,
+ "coloreada": false,
+ "duracion_narracion": 8.992,
+ "ancho_entrada": 640,
+ "alto_entrada": 360,
+ "ancho_salida": 640,
+ "alto_salida": 360,
+ "duracion_video": 8.0,
+ "estilo": "Hayao",
+ "clip": {
+  "fps": 29.97002997002997,
+  "fps_salida": 15.0,
+  "cuadros": 120,
+  "medidas": [
+   640,
+   360
+  ]
+ },
+ "mejorada": "mejorada.mp4",
+ "narracion": "narracion.wav",
+ "descarga": "descarga.mp4",
+ "antes": "antes.mp4"
+}

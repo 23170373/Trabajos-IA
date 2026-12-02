@@ -1,0 +1,47 @@
+Videos de prueba descargados de Wikimedia Commons el 28 nov 2026 (versiones recodificadas a 480p).
+
+ninas_jugando_cc0.webm
+  Original: https://commons.wikimedia.org/wiki/File:Dali-Girls-playing-20241229.webm
+  Autor: Saimmx. Licencia: CC0 (dominio público).
+
+holi_ninos_ccbysa.webm
+  Original: https://commons.wikimedia.org/wiki/File:Children_playing_colors_during_Holi_in_a_Bengaluru_street.webm
+  Autor: Psubhashish. Licencia: CC BY-SA 4.0 (hay que dar crédito al mostrarlo).
+
+roundhay_1888_dominio_publico.webm
+  Original: https://commons.wikimedia.org/wiki/File:Roundhay_Garden_Scene_(1888).webm
+  Autor: Louis Le Prince (1888). Licencia: dominio público. Sirve para simular un video familiar muy viejo.
+
+atardecer_tatooine.mp4
+  Original: Star Wars: Episodio IV, Una nueva esperanza (1977), escena del atardecer binario, segundos 14 a 22 del clip de YouTube "Binary sunset... from A New Hope".
+  Autor: Lucasfilm, Star Wars (1977). Licencia: todos los derechos reservados.
+  Nota: se usa solo para la demostración escolar y no se sube al repositorio.
+
+interstellar_ola.mp4
+  Original: Interstellar (2014), escena de la ola en el planeta de Miller, segundos 56 a 64 del clip oficial de Paramount Movies.
+  Autor: Paramount, Interstellar. Licencia: todos los derechos reservados.
+  Nota: se usa solo para la demostración escolar y no se sube al repositorio.
+
+oblivion_torre.mp4
+  Original: Oblivion (2013), video del rodaje de la Sky Tower, segundos 41 a 45.8.
+  Autor: Universal Pictures, Oblivion. Licencia: todos los derechos reservados.
+  Nota: se usa solo para la demostración escolar y no se sube al repositorio.
+
+thor_asgard.mp4
+  Original: Thor: Ragnarok (2017), escena eliminada "Viajando a Asgard", segundos 4 a 12.
+  Autor: Marvel Studios, Thor: Ragnarok. Licencia: todos los derechos reservados.
+  Nota: se usa solo para la demostración escolar y no se sube al repositorio.
+
+Fotografías de prueba
+
+old_photo_05.jpg y old_photo_20.jpg (en multimedia/)
+k.jpg, old_photo_01.jpg, old_photo_11.jpg, old_photo_16.jpg y
+old_photo_24.jpg (en multimedia/opciones_adicionales/)
+  Origen: conjunto de fotografías antiguas descargado como archive.zip para
+  las pruebas del proyecto.
+  Licencia: no viene documentada en la descarga.
+  Nota: se usan solo para la demostración escolar y no se suben al
+  repositorio, porque no se puede acreditar su autoría.
+
+foto_familia.jpg y anteriores/navidad.jpeg
+  Fotografías familiares propias. No se suben al repositorio.

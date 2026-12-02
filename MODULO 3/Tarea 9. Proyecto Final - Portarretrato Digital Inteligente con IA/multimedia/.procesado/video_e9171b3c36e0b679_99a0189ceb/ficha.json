@@ -1,0 +1,29 @@
+{
+ "tipo": "video",
+ "descripcion": "En el video hay una gran sala llena de muchas mesas y sillas, iluminada por luces y rodeada por un techo. En las mesas hay varios objetos, y en el fondo hay una pantalla.",
+ "descripcion_ingles": "The image shows a large room filled with lots of tables and chairs, illuminated by lights and surrounded by a ceiling. On the tables there are various objects, and in the background there is a screen.",
+ "objetos": "El detector encontró 3 suitcase, 1 tvmonitor.",
+ "corregida": false,
+ "caras_arregladas": 0,
+ "coloreada": false,
+ "duracion_narracion": 12.448,
+ "ancho_entrada": 512,
+ "alto_entrada": 288,
+ "ancho_salida": 512,
+ "alto_salida": 288,
+ "duracion_video": 4.833333333333333,
+ "estilo": "Ghibli",
+ "clip": {
+  "fps": 23.976023976023978,
+  "fps_salida": 12.0,
+  "cuadros": 58,
+  "medidas": [
+   512,
+   288
+  ]
+ },
+ "mejorada": "mejorada.mp4",
+ "narracion": "narracion.wav",
+ "descarga": "descarga.mp4",
+ "antes": "antes.mp4"
+}

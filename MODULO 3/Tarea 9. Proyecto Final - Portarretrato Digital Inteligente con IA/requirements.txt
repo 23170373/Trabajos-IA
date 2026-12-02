@@ -1,0 +1,35 @@
+# Portarretrato digital inteligente con IA
+# Versiones con las que la aplicación quedó probada y funcionando
+# en Windows 11 con Python 3.12.4 y procesador, sin tarjeta gráfica
+
+gradio==6.31.0
+transformers==5.12.0
+torch==2.12.0
+
+# RT-DETR y Swin2SR preparan la imagen con torchvision; debe ir a la par de torch
+torchvision==0.27.0
+
+onnxruntime==1.26.0
+huggingface-hub==1.19.0
+pillow==11.3.0
+numpy==2.3.5
+
+# OpenCV trae el buscador de caras que CodeFormer necesita para saber
+# dónde recortar antes de reconstruir
+opencv-python==4.13.0.92
+
+# El traductor Marian necesita sentencepiece para separar las palabras
+sentencepiece==0.2.3
+
+# comparar_calidad.py mide con psutil el pico de memoria de cada corrida
+psutil==7.2.2
+
+# Los videos se escriben como MP4 H.264, que es lo que reproduce el
+# navegador. imageio-ffmpeg trae su propio ffmpeg, porque esta computadora
+# no lo tiene instalado y el VideoWriter de OpenCV solo escribe mp4v
+imageio-ffmpeg==0.8.2
+
+
+# Estilo Ghibli en video (requiere PyTorch con CUDA; descarga ~4.5 GB la primera vez)
+diffusers>=0.30.0
+accelerate>=0.33.0

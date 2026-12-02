@@ -1,0 +1,29 @@
+{
+ "tipo": "video",
+ "descripcion": "En el video hay un hombre y una mujer caminando por un camino delante de una casa, rodeado de árboles. La imagen está en blanco y negro, dándole una sensación atemporal.",
+ "descripcion_ingles": "The image shows a man and woman walking down a path in front of a house, surrounded by trees. The image is in black and white, giving it a timeless feel.",
+ "objetos": "El detector encontró 3 person.",
+ "corregida": false,
+ "caras_arregladas": 0,
+ "coloreada": false,
+ "duracion_narracion": 13.552,
+ "ancho_entrada": 640,
+ "alto_entrada": 472,
+ "ancho_salida": 640,
+ "alto_salida": 472,
+ "duracion_video": 1.6666666666666667,
+ "estilo": "Hayao",
+ "clip": {
+  "fps": 24.0,
+  "fps_salida": 15.0,
+  "cuadros": 25,
+  "medidas": [
+   640,
+   472
+  ]
+ },
+ "mejorada": "mejorada.mp4",
+ "narracion": "narracion.wav",
+ "descarga": "descarga.mp4",
+ "antes": "antes.mp4"
+}

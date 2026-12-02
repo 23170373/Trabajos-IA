@@ -1,0 +1,29 @@
+{
+ "tipo": "video",
+ "descripcion": "En el video hay un grupo de personas de pie alrededor de un árbol en medio de un parque. Hay árboles, plantas, hierba, bancos, postes de luz y edificios en el fondo, y el cielo es visible por encima de ellos. En primer plano, hay una niña y un niño de pie en el suelo.",
+ "descripcion_ingles": "The image shows a group of people standing around a tree in the middle of a park. There are trees, plants, grass, benches, light poles, and buildings in the background, and the sky is visible above them. In the foreground, there is a girl and a boy standing on the ground.",
+ "objetos": "El detector encontró 6 person, 2 bench, 1 bicycle, 1 sports ball.",
+ "corregida": false,
+ "caras_arregladas": 0,
+ "coloreada": false,
+ "duracion_narracion": 17.312,
+ "ancho_entrada": 640,
+ "alto_entrada": 360,
+ "ancho_salida": 640,
+ "alto_salida": 360,
+ "duracion_video": 8.0,
+ "estilo": "Hayao",
+ "clip": {
+  "fps": 30.0,
+  "fps_salida": 15.0,
+  "cuadros": 120,
+  "medidas": [
+   640,
+   360
+  ]
+ },
+ "mejorada": "mejorada.mp4",
+ "narracion": "narracion.wav",
+ "descarga": "descarga.mp4",
+ "antes": "antes.mp4"
+}

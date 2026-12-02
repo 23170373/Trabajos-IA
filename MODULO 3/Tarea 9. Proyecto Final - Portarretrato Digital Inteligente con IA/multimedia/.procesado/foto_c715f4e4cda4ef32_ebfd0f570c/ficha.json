@@ -1,0 +1,16 @@
+{
+ "descripcion": "Es una vieja foto de un grupo de niños y una mujer posando para una foto. La mujer está de pie en el centro del grupo, rodeada por los niños.",
+ "descripcion_ingles": "The image shows an old photo of a group of children and a woman posing for a picture. The woman is standing in the center of the group, surrounded by the children.",
+ "objetos": "El detector encontró 6 person, 3 tie.",
+ "corregida": false,
+ "caras_arregladas": 0,
+ "coloreada": true,
+ "duracion_narracion": 10.0,
+ "ancho_entrada": 320,
+ "alto_entrada": 315,
+ "ancho_salida": 2560,
+ "alto_salida": 2520,
+ "estilo_foto": "Ghibli (SDXL)",
+ "mejorada": "mejorada.png",
+ "narracion": "narracion.wav"
+}

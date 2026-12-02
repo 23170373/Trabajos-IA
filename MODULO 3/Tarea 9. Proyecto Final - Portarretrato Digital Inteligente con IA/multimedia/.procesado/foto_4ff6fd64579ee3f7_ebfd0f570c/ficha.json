@@ -1,0 +1,16 @@
+{
+ "descripcion": "Es una vieja foto en blanco y negro de una familia posando para una foto con un perro en primer plano.",
+ "descripcion_ingles": "The image shows an old black and white photo of a family posing for a picture with a dog in the foreground.",
+ "objetos": "El detector encontró 4 person, 1 dog, 1 tie.",
+ "corregida": false,
+ "caras_arregladas": 0,
+ "coloreada": false,
+ "duracion_narracion": 7.344,
+ "ancho_entrada": 235,
+ "alto_entrada": 320,
+ "ancho_salida": 1880,
+ "alto_salida": 2560,
+ "estilo_foto": "Ghibli (SDXL)",
+ "mejorada": "mejorada.png",
+ "narracion": "narracion.wav"
+}
